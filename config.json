@@ -1,0 +1,17 @@
+{
+  "layouts": {
+    "example_game_bottom": {
+      "description": "Default bottom strip crop (use auto-crop).",
+      "roi": null
+    },
+    "example_custom": {
+      "description": "Sample ROI for a layout where hand is at x=200,y=600,w=1200,h=240",
+      "roi": [
+        200,
+        600,
+        1200,
+        240
+      ]
+    }
+  }
+}
